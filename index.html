@@ -77,15 +77,15 @@ footer h4{color:#fff;margin-bottom:14px}footer a{display:block;color:#d4d4d4;tex
 .copy{border-top:1px solid rgba(255,255,255,.14);margin-top:36px;padding-top:20px;font-size:13px;opacity:.8}
 .more-tools{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:28px}.more-tools a{font-size:14px}
 .reveal{opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s}.reveal.in{opacity:1;transform:none}
-.ad-slot{margin:22px auto;max-width:min(1180px,92vw);border:1px dashed var(--line);border-radius:14px;background:var(--card);color:var(--mut);display:grid;place-items:center;text-align:center;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:10px;overflow:hidden}
+.ad-slot{margin:20px auto;max-width:min(1180px,92vw);border:0;border-radius:14px;background:transparent;color:var(--mut);display:grid;place-items:center;text-align:center;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:0;overflow:hidden}body{padding-bottom:72px}
 .ad-slot small{display:block;font-weight:600;letter-spacing:.04em;text-transform:none;margin-top:4px}
 .ad-leaderboard{min-height:90px}.ad-rectangle{min-height:250px;max-width:min(336px,92vw)}
-.ad-infeed{min-height:120px}.ad-mobile{min-height:50px}
+.ad-infeed{min-height:90px}.ad-mobile{min-height:50px}
 .ad-rail{position:fixed;top:120px;width:160px;min-height:600px;margin:0;z-index:40;display:none}
 .ad-rail-l{left:12px}.ad-rail-r{right:12px}
 @media(min-width:1460px){.ad-rail{display:grid}}
 .ad-sticky{position:fixed;left:50%;transform:translateX(-50%);bottom:10px;width:min(728px,94vw);min-height:50px;margin:0;z-index:60;box-shadow:0 10px 30px rgba(0,0,0,.18)}
-.ad-sticky button{position:absolute;top:4px;right:8px;border:0;background:none;color:inherit;font-size:16px;cursor:pointer;line-height:1}
+.ad-sticky button{position:absolute;top:2px;right:6px;width:26px;height:26px;border-radius:50%;border:0;background:rgba(0,0,0,.72);color:#fff;font-size:15px;cursor:pointer;line-height:1;z-index:2}
 .ad-slot iframe{border:0;max-width:100%;display:block;margin:0 auto}
 .ad-leaderboard iframe,.ad-infeed iframe{width:min(728px,100%);height:90px}
 .ad-rectangle iframe{width:300px;height:250px}.ad-mobile iframe{width:320px;height:50px}
@@ -94,6 +94,7 @@ footer h4{color:#fff;margin-bottom:14px}footer a{display:block;color:#d4d4d4;tex
 nav.links{display:none;position:absolute;top:68px;left:4vw;right:4vw;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;flex-direction:column;gap:14px;box-shadow:0 24px 50px rgba(0,0,0,.15)}
 nav.links.open{display:flex}.burger{display:block}.cta-band{padding:36px 22px}section{padding:48px 0}.two{grid-template-columns:1fr}
 .logo{font-size:15px;white-space:normal}}
+@media(max-width:760px){.ad-leaderboard,.ad-infeed{min-height:50px}.ad-leaderboard iframe,.ad-infeed iframe{height:50px}.ad-slot{margin:16px auto}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style></head>
 <body>
