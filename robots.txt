@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://uae-vat-calculator.pages.dev/sitemap.xml

@@ -1,0 +1,12 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<style>html,body{margin:0;padding:0;overflow:hidden;background:transparent;text-align:center}</style></head>
+<body><script>
+(function(){var q=new URLSearchParams(location.search);
+var sizes={"728x90":[728,90],"300x250":[300,250],"320x50":[320,50],"160x600":[160,600]};
+var size=q.get("s"),key=q.get("k");
+if(size==="728x90"&&window.innerWidth<728){size="320x50";key=q.get("km");}
+if(!sizes[size]||!/^[a-f0-9]{32}$/.test(key||""))return;
+window.atOptions={key:key,format:"iframe",height:sizes[size][1],width:sizes[size][0],params:{}};
+var s=document.createElement("script");s.setAttribute("data-cfasync","false");
+s.src="https://bauval.org/22/"+key;document.body.appendChild(s);})();
+</script></body></html>
